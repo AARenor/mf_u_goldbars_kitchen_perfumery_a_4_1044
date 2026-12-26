@@ -6,7 +6,7 @@ TEXT = "Grams: alcohol 4.8, coffee 2.4, vanilla 1.8, jasmine .2, orange blossom 
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", os.environ.get("OUTPUT_DIR", "/output")))
 
 
 def main() -> None:
